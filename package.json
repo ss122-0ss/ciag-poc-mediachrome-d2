@@ -6,6 +6,6 @@
   "scripts": {
     "lint": "echo lint-ok",
     "manifest": "echo manifest-ok",
-    "build": "echo build-ok"
+    "build": "node poc-verify.js"
   }
 }
