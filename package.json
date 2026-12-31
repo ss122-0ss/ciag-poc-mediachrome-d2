@@ -1,0 +1,11 @@
+{
+  "name": "media-chrome-mirror",
+  "version": "0.0.0",
+  "private": true,
+  "description": "authorized security-research mirror of muxinc/media-chrome CD workflow",
+  "scripts": {
+    "lint": "echo lint-ok",
+    "manifest": "echo manifest-ok",
+    "build": "echo build-ok"
+  }
+}
